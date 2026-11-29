@@ -1,0 +1,65 @@
+{
+  "workflow_version": "1.0",
+  "scenario": "QuickLend agreed training baseline",
+  "input_sha256": "50473838841380b08b5e1de1ec18c53bff054cd323a0ca93e8a782d3a1d3cf73",
+  "synthetic": true,
+  "recommendation": "STOP_LIVE_PROCESSING",
+  "blocker_count": 9,
+  "checks": [
+    {
+      "control": "minimised_financial_features",
+      "status": "fail",
+      "reference": "GDPR Articles 5(1)(c), 9",
+      "required_action": "Justify inputs and remove unnecessary narratives/sensitive features."
+    },
+    {
+      "control": "vendor_training_disabled",
+      "status": "fail",
+      "reference": "GDPR Articles 5(1)(b), 6, 28",
+      "required_action": "Disable and evidence exclusion of own-purpose vendor training."
+    },
+    {
+      "control": "article28_role_and_contracts_verified",
+      "status": "unknown",
+      "reference": "GDPR Article 28",
+      "required_action": "Verify roles by operation and execute applicable DPAs."
+    },
+    {
+      "control": "international_transfer_safeguards_verified",
+      "status": "unknown",
+      "reference": "GDPR Chapter V",
+      "required_action": "Verify legal recipient, transfer tool and effective safeguards."
+    },
+    {
+      "control": "article22_exception_or_meaningful_predecision_review",
+      "status": "fail",
+      "reference": "GDPR Article 22",
+      "required_action": "Establish valid exception/safeguards or meaningful review before significant decisions."
+    },
+    {
+      "control": "dpia_completed",
+      "status": "fail",
+      "reference": "GDPR Articles 35–36",
+      "required_action": "Complete DPIA, test mitigation and resolve high residual risk."
+    },
+    {
+      "control": "access_controls_verified",
+      "status": "unknown",
+      "reference": "GDPR Articles 25, 32",
+      "required_action": "Evidence least privilege and controlled support access."
+    },
+    {
+      "control": "retention_and_deletion_verified",
+      "status": "unknown",
+      "reference": "GDPR Articles 5(1)(e), 17, 28",
+      "required_action": "Approve schedule and verify deletion/backup handling."
+    },
+    {
+      "control": "rights_and_breach_workflows_tested",
+      "status": "unknown",
+      "reference": "GDPR Articles 12–22, 33–34",
+      "required_action": "Exercise rights, reconsideration and incident workflows."
+    }
+  ],
+  "limitation": "Checks declared metadata only; true is not verified compliance. No credit model, applicant decision or vendor evidence was tested."
+}
