@@ -1,0 +1,31 @@
+{
+  "scenario": "QuickLend agreed training baseline",
+  "synthetic": true,
+  "assessment_date": "2026-11-29",
+  "monthly_applications": 5000,
+  "data_subject_countries": [
+    "DE",
+    "NL"
+  ],
+  "host_country": "DE",
+  "vendor_legal_country": "US",
+  "controls": {
+    "minimised_financial_features": false,
+    "vendor_training_disabled": false,
+    "article28_role_and_contracts_verified": null,
+    "international_transfer_safeguards_verified": null,
+    "article22_exception_or_meaningful_predecision_review": false,
+    "dpia_completed": false,
+    "access_controls_verified": null,
+    "retention_and_deletion_verified": null,
+    "rights_and_breach_workflows_tested": null
+  },
+  "facts": {
+    "transaction_descriptions_included": true,
+    "shared_model_reuse_allowed_by_draft": true,
+    "us_support_access": true,
+    "borderline_only_human_review": true,
+    "rejected_retention_months": 24
+  },
+  "evidence_basis": "Training assumptions; no real vendor documentation or live system verification."
+}
